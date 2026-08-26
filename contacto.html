@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Medic Serbo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="brand-area"><a href="index.html"><img class="brand-mark" src="img/logo.png" alt="Logo Medic Serbo"></a></div>
+    <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="enfermedades.html">Enfermedades</a>
+        <a href="prevencion.html">Prevención</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+<main class="page-main">
+    <section class="page-intro">
+        <h1>Contacto</h1>
+        <p>Medic Serbo · Información médica educativa para toda la familia.</p>
+        <a class="page-back" href="index.html">← Volver al inicio</a>
+    </section>
+    <section class="contact-section">
+<p class="contact-subtitle">¿Tienes alguna consulta? Escríbenos</p>
+<form class="contact-form" onsubmit="return enviarFormulario(event)">
+<div class="field"><label for="nombre">Nombre</label><input id="nombre" type="text" required></div>
+<div class="field"><label for="direccion">Dirección</label><input id="direccion" type="text"></div>
+<div class="field"><label for="correo">Correo</label><input id="correo" type="email" required></div>
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" type="tel"></div>
+<div class="field message-field"><label for="consulta">Consulta</label><textarea id="consulta" rows="4"></textarea></div>
+<button class="send-button" type="submit">Enviar</button>
+</form>
+<div class="rating" aria-label="Calificación"><button onclick="calificar(1)" type="button">★</button><button onclick="calificar(2)" type="button">★</button><button onclick="calificar(3)" type="button">★</button><button onclick="calificar(4)" type="button">★</button><button onclick="calificar(5)" type="button">★</button></div>
+</section>
+<div class="info-grid">
+<article class="info-card full-card"><h2>Información</h2><p>Medic Serbo es un sitio educativo. Para diagnósticos, tratamientos o emergencias, acude a un profesional o establecimiento de salud.</p></article>
+</div>
+</main>
+<footer><p>© 2026 Medic Serbo · Información médica educativa</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
